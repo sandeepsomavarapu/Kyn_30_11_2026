@@ -58,7 +58,7 @@ software-->set of programs-->set of instructions-->PL
 			
 		Diff Areas where we can us python	
 				1)standalone apps / desktop 			corepython,tkinter
-				2)web apps 								django,flask
+				2)web apps 								django,flask 
 				3)networking
 				4)AI/ML
 				5)IOT
@@ -69,7 +69,7 @@ Features:
 					'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 
 					'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield'
 		2)dynamic typed PL    
-		3)Rich Library     numpy,pandas,matplot lib,seaborn    pip install  numpy
+		3)Rich Library     numpy,pandas,matplot lib,seaborn    pip install  numpy    numpy.py
 		4)Robust
 		5)Interpreted Execution			
 		6)Free source and Open Source            -->jython,cpython,rubypython        
@@ -158,6 +158,7 @@ if we have requirement to store group of objects as key,values
 		4.haterogeneous key/values
 		5.mutable
 
+.py
 
 
 
@@ -168,9 +169,33 @@ if we have requirement to store group of objects as key,values
 
 
 
+python.org -->python
+py Test.py
+
+compiler  -->pycache-->compiled python file
+interpreter-->pyc
+PVM   ->output
+
+IDE-->VSCODE
+
+py-->module
 
 
+package -->folder
+module-->file,subfolder
 
+import test
+import test as t
+from test import age
+from test import age as a
+from test import age,name
+from test import *
 
+import numpy as np
+import pandas as pd
+from numpy import array
+
+ctrl+/  -->comments
+ctrl+k ,ctrl+f-->formatting
 
 
