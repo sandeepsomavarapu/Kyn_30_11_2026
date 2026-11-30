@@ -1,0 +1,176 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://github.com/sandeepsomavarapu/Kyn_30_11_2026.git
+
+ https://cloud.cdp.rpsconsulting.in/console/
+ 
+ 
+Python
+VSCODE-IDE
+
+
+
+Language:
+========
+			communication-->A,BCD
+Programming Language:
+====================			
+communication  -->machine
+software-->set of programs-->set of instructions-->PL
+
+		C,Java,python,...
+		java,python,.net,go...OOP
+		python-->1989--->guido van rossam
+		
+			1991  feb 20th
+			
+			Object Oriented
+		
+		1)easy syntax
+		
+		java
+			welcome to java
+		Welcome.java	
+	class Welcome{
+	public static void main(String args[])
+	{
+	System.out.println("welcome to java")
+	}
+	}		
+			keywords-->python-->30+
+									java--->53+
+			python-->the complete monty python circus 
+			
+			1.x
+			2.x
+			3.x
+			
+		Diff Areas where we can us python	
+				1)standalone apps / desktop 			corepython,tkinter
+				2)web apps 								django,flask
+				3)networking
+				4)AI/ML
+				5)IOT
+				
+Features:
+		1)easy
+					'False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 
+					'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 
+					'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield'
+		2)dynamic typed PL    
+		3)Rich Library     numpy,pandas,matplot lib,seaborn    pip install  numpy
+		4)Robust
+		5)Interpreted Execution			
+		6)Free source and Open Source            -->jython,cpython,rubypython        
+
+ExecutionFlow****
+
+indentation
+
+
+Identifiers:
+========
+		any name in python 
+			class,method,variable....
+				
+				a-z
+				A-Z
+				0-9
+				_
+	variable	:its container 
+
+				contactname:contactnumber
+				sandeep:99090909090
+Datatypes:
+		int,str,bool,float,complex,range....
+		
+		list,set,tuple,dict,frozenset--
+		
+""
+''
+'''   
+"""
+docstring
+
+		index
+		int,float,str,print,type,
+		
+		imuttable-->fixed 
+		muttable   ->not fixed
+		
+Advanced DT		
+			multiple values
+
+list,set,tuple,dict,frozenset
+
+			names
+
+List:
+if we have requirement to store group of values as single  entity
+
+	1.duplicates are allowed
+	2.insertion order is preserved
+	3.[]
+	4.homogeneous ,haterogeneous objects are allowed
+	5.mutable
+
+Tuple:  tuple is imutable version of list
+if we have requirement to store group of values as single  entity
+	1.duplicates are allowed
+	2.insertion order is preserved
+	3.()
+	4.homogeneous ,haterogeneous objects are allowed
+	5.immutable
+
+Set:
+if we have requirement to store group of values as single  entity
+
+	1.duplicates are  not allowed
+	2.insertion order is  not preserved
+	3.{}
+	4.homogeneous ,haterogeneous objects are allowed
+	5.mutable
+	
+FrozenSet:
+if we have requirement to store group of values as single  entity
+
+	1.duplicates are  not allowed
+	2.insertion order is  not preserved
+	3.frozenset
+	4.homogeneous ,haterogeneous objects are allowed
+	5.immutable
+dict:
+if we have requirement to store group of objects as key,values
+		1.keys must be unique 
+		2.values can be duplicates
+		3.{}
+		4.haterogeneous key/values
+		5.mutable
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
