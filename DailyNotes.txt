@@ -9,7 +9,8 @@
 
 
 
-
+DAY-1:
+-------
 
 https://github.com/sandeepsomavarapu/Kyn_30_11_2026.git
 
@@ -36,7 +37,7 @@ software-->set of programs-->set of instructions-->PL
 			1991  feb 20th
 			
 			Object Oriented
-		
+		C,ABC,C++,modules-->modula-3,functional programming --->c
 		1)easy syntax
 		
 		java
@@ -69,7 +70,7 @@ Features:
 					'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 
 					'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield'
 		2)dynamic typed PL    
-		3)Rich Library     numpy,pandas,matplot lib,seaborn    pip install  numpy    numpy.py
+		3)Rich Library     numpy,pandas,matplot lib,seaborn  -->EDA  pip install  numpy    numpy.py
 		4)Robust
 		5)Interpreted Execution			
 		6)Free source and Open Source            -->jython,cpython,rubypython        
@@ -195,7 +196,108 @@ import numpy as np
 import pandas as pd
 from numpy import array
 
+input()
 ctrl+/  -->comments
 ctrl+k ,ctrl+f-->formatting
 
+day-2 day-3 day-4
 
+day-5 case study  MCQ test 
+
+
+Day-2:-
+=======
+List:
+====
+if we have requirement to store group of values as single  entity
+
+	1.duplicates are allowed
+	2.insertion order is preserved
+	3.[]
+	4.homogeneous ,haterogeneous objects are allowed
+	5.mutable
+
+
+String:
+========
+	group of chars
+				""
+				gender='m'    str
+				
+				'' /"" /''' /"""
+					"    '   '      "
+					'       "  "                '
+					
+					name="india hyderabad"
+					index
+					name[1]
+					slicing :
+					name[2:6:step]
+					name[100]
+					
+					name=input()
+					
+					int
+					age=12
+					salary=123.4
+					result=True
+					str="True/123/123.4"
+					
+					
+					A-65
+					
+					
+					Encoding
+					
+					ASCII
+						7 bits
+					UTF-8
+					
+					UTF-16,32
+					java 
+					windows
+					
+					65-->01010100
+					
+	Python is object oriented PL		
+
+OOPS--->methodology
+			features					code reusability,security
+				inheritance
+				encapsulation
+				polymorphisam			+
+				abstraction
+					
+					10000 lines 
+			class ,object	
+		
+				class->blueprint(class is collection of  methods and variables ...)
+				object -->instance of a class
+
+				class-->building plan
+				object-->building
+
+		car-->tata car,huyndai car
+		tree -->banana tree,mango tree
+
+
+
+
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
