@@ -280,24 +280,99 @@ OOPS--->methodology
 		car-->tata car,huyndai car
 		tree -->banana tree,mango tree
 
+constructor:which is used to intialize th object
+	constructor will be called at the time of object creation
+classname()-->constructor  java	
+constructor()-->JS
+__init__()-->python
 
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					when we import 
+					-m
+					
+				Inheritance:	
+						
+						
+						class Parent:  super class/base
+									100 methds 
+									50 variables
+									
+						class Child (Parent):  sub class
+									20 methods+99
+									
+									add()
+									....
+									10  variables
+									
+Variables:
+			 name="suresh"
+		local variables
+		global variables 
+					instance and static /class 
 
-
+							    local variable
+								instance variable 
+								class/static variable
+								
+instance variable:
+	if the value of the variable is varied from one object to another 
+	  eid,sid,aadhar,pan,accno
+	when ever we create object instance variables will get memory  
+	
+	where we can declare instance
+			1)inside the constructor by using self
+			2)inside the instance method using self
+			3)outside the class  by using object reference 
+	  
+static /class variable:
+	if the value of the variable is same for every object 
+	  schoolname,collegename,countryname,statename
+	static properties will get memory only once 	
+	
+	where we can declare static
+			1)inside the constructor by using classname
+			2)inside the instance method using  classname
+			3)outside the class  by using classname 
+	  
+	  
+	  3 types of methods
+			instance method   self
+			@staticmethod  
+			@classmethod  cls
+			
+			Class A:
+			name="suresh"  #public
+			_orgname="kyndryl" #protected
+			__pinnum=1234
+			
+			
+			class B(A)
+							name
+						_orgname
+			class C
+							name 
+							_orgname   #error
+			
+			 the __dict__ property 
+			 
+			 
+				__
+				
+				diamond problem
 					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
-					
+				
+				
+				
