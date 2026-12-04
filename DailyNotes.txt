@@ -1,14 +1,5 @@
 
 
-
-
-
-
-
-
-
-
-
 DAY-1:
 -------
 
@@ -38,6 +29,11 @@ software-->set of programs-->set of instructions-->PL
 			
 			Object Oriented
 		C,ABC,C++,modules-->modula-3,functional programming --->c
+		java -->functional programming  2014  
+		def   m1():
+				
+		
+		
 		1)easy syntax
 		
 		java
@@ -57,9 +53,9 @@ software-->set of programs-->set of instructions-->PL
 			2.x
 			3.x
 			
-		Diff Areas where we can us python	
+		Diff Areas where we can us python																	core python  ,pdbc
 				1)standalone apps / desktop 			corepython,tkinter
-				2)web apps 								django,flask 
+				2)web apps 								django,flask  -->db,html,css,js   -->react (axio),angular
 				3)networking
 				4)AI/ML
 				5)IOT
@@ -165,11 +161,6 @@ if we have requirement to store group of objects as key,values
 
 
 
-
-
-
-
-
 python.org -->python
 py Test.py
 
@@ -266,7 +257,7 @@ OOPS--->methodology
 				inheritance
 				encapsulation
 				polymorphisam			+
-				abstraction
+				abstraction   abs
 					
 					10000 lines 
 			class ,object	
@@ -286,11 +277,15 @@ classname()-->constructor  java
 constructor()-->JS
 __init__()-->python
 
+					module is a collection python code 
 					
+							100 modules-->folder(package)
 					
-					
-					
-					
+							BankApp-->Python
+										Backend
+												db-->
+												bl
+										Frontend
 					
 					
 					
@@ -373,6 +368,110 @@ static /class variable:
 				
 				diamond problem
 					
+				BankApp--	
+						Frontend  20
+						backend   100				import 
+						DB				10
+						..
+						...
+									import demo
+									import demo as d
+												d.m1()
+									from  demo import m1
+									from demo import *
+	Exception Handling:
+==================	
+									
+						with out exception handling
+								1)system defined error message
+								2)abnormal termination
+						with  exception handling
+								1)user freindly messages
+								2)normal termination			
+									
+							Object-->by default parent class for every python class
+																																				1 open db
+																																				2    insert  -->error
+																																				3    update
+																																				4   finally {close}
+							
+				try				-->risky code,error code 
+				except       -->handling code 
+				finally        -->will execute always  cleanup code(whether exception is there or not and handled or not )
+				else				-->
+				raise           -->raise error explicitly 
 				
+															BaseException
 				
-				
+							Exception
+							
+							ZeroDivisionError
+							TypeError
+							ValueError
+							NameError
+							
+							........
+File IO	:
+========
+
+object-->temp
+		python-->File(txt,word,excel,csv,.....)
+			file
+			python-->db-->PDBC
+			
+			open()  -->mode  w,r,a,t,b....
+			write()
+			writelines()
+			read()
+			readlines()
+			close()
+			
+			openpyxl    
+			pip install openpyxl
+	
+
+	__init__.py
+	
+	webapp
+			...			__init__.py--->zero code
+			...	
+				...
+					...
+	
+def  add_of_two(a,b):
+		result=a+b
+		return result
+		
+addition=add_of_two(10,20)
+print(addition)
+
+functional programming
+
+no def keywords
+no name is required 
+no need use ()
+no need to return keyword
+add lambda keyword
+
+def  square(a):
+		result=a*a
+		return result
+  lambda ->(a,b):a+b
+  =>
+  lambda ->(a,b):a+b
+	lambda->a:a*a
+		
+		nonlocal
+						count=1
+						count=count+1
+						count+=1
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
